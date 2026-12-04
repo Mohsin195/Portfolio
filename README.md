@@ -1,4 +1,4 @@
-# Muhammad Mohsin — AI Engineer Portfolio
+# Muhammad Mohsin - AI Engineer Portfolio
 
 **LLM · RAG · AI Agents · Automation**
 
