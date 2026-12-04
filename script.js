@@ -182,10 +182,10 @@ const SERVICES = [
 const SKILLS = [
   { ico: "🧠", t: "AI & Machine Learning", s: ["Large Language Models", "RAG", "Prompt Engineering", "NLP", "Semantic Similarity", "Embeddings", "OCR", "AI Agents"] },
   { ico: "🐍", t: "Programming & Backend", s: ["Python", "FastAPI", "REST APIs", "JavaScript (n8n)"] },
-  { ico: "⚡", t: "LLM Tools & Automation", s: ["OpenAI API", "n8n", "Apify", "Workflow Automation", "Cloudinary"] },
-  { ico: "🗄️", t: "Databases", s: ["SQL Server", "SQLite", "SQL", "Text-to-SQL", "Vector Search"] },
+  { ico: "⚡", t: "LLM Tools & Automation", s: ["OpenAI API", "LangChain", "n8n", "Apify", "Workflow Automation", "Cloudinary"] },
+  { ico: "🗄️", t: "Databases", s: ["SQL Server", "SQLite", "SQL", "Text-to-SQL", "Vector Databases"] },
   { ico: "🔌", t: "API Integrations", s: ["Google Sheets API", "Google Calendar API", "Google Drive API", "OAuth 2.0", "Buffer API", "Meta Graph API", "LinkedIn API", "WhatsApp API"] },
-  { ico: "☁️", t: "Cloud & Delivery", s: ["AWS (ML Foundations)", "Vercel", "Git & GitHub", "Production Deployment"] },
+  { ico: "☁️", t: "Cloud & Delivery", s: ["Docker", "Azure", "AWS (ML & Cloud Foundations)", "Vercel", "Git & GitHub", "Production Deployment"] },
 ];
 
 /* =========================================================

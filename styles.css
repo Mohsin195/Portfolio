@@ -460,6 +460,7 @@ ul { margin: 0; padding: 0; }
 .tl-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
 .tl-top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
 .tl-card h3 { font-size: 19px; font-weight: 700; }
+.tl-pt { font-size: 12px; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 2px 8px; border-radius: 999px; vertical-align: 3px; margin-left: 4px; }
 .tl-date { font-size: 13px; font-weight: 600; color: var(--primary); background: var(--bg-tint); padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
 .tl-org { color: var(--muted); font-size: 14px; margin: 4px 0 12px; }
 .tl-card ul, .certs { list-style: none; display: grid; gap: 8px; }
